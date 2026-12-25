@@ -1,0 +1,10 @@
+# Konfiguration fuer actions/labeler. Ohne diese Datei bricht der Labeler mit
+# "The configuration file is missing" ab - genau das passierte bisher bei jedem
+# Pull Request in diesem Repository.
+#
+# Es wird ausschliesslich das Label "documentation" verwendet, das in den
+# Repositories bereits existiert. Labels, die es nicht gibt, kann der Labeler
+# nicht setzen und bricht dann mit einem Fehler ab.
+documentation:
+  - changed-files:
+    - any-glob-to-any-file: ['**/*.md', 'docs/**', 'README*', '*.md']
