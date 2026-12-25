@@ -77,3 +77,11 @@ The tracks in the videos are not free to use. If you\'d like to use the music in
 :::
 :::
 
+::: legacy-archive
+## Legacy-Bestand
+
+Die frühere Seite existierte in drei Repos (`jessejay`, `jessejay.org`, `djjessejay-`) in
+unterschiedlichem, teils beschädigtem Zustand. Was davon erhalten bleibt, liegt unter
+[`archive/legacy-site/`](archive/legacy-site/README.md) — mit Prüfsummen, Herkunft und einer Liste dessen,
+was bewusst **nicht** übernommen wurde ([`MANIFEST.json`](archive/legacy-site/MANIFEST.json)).
+:::
