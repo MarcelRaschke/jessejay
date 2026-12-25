@@ -1,0 +1,200 @@
+{
+  "manifestVersion": 1,
+  "generatedAt": "2026-12-25",
+  "issue": "MarcelRaschke/jessejay#31",
+  "method": "git ls-files + SHA-256 je Datei über die Klone von jessejay, jessejay.org und djjessejay-; ergänzend 'file'-Typ und Byte-Größe.",
+  "taken": [
+    {
+      "path": "archive/legacy-site/db/djjessejay.sql",
+      "sha256": "8769fc91142cad204114637b4014751821fde911a81cf69bb2b15f9946f5bc07",
+      "bytes": 251898,
+      "origin": "MarcelRaschke/djjessejay- : djjessejay.sql",
+      "role": "database-dump",
+      "note": "Einziger vollständiger DB-Stand im Trio; existiert genau einmal."
+    },
+    {
+      "path": "archive/legacy-site/snapshots/homepage-djjessejay-variant.html",
+      "sha256": "55faf6d0e96cda1aa83923426fdddf67321188a44b80c2854115bcd1609433d2",
+      "bytes": 18258,
+      "origin": "MarcelRaschke/djjessejay- : home.html",
+      "role": "homepage-snapshot",
+      "note": "Eigenständige de-CH-Fassung (Titel \"djjessejay.ch | djjessejay.ch\"). Wort-Jaccard 0.07 gegen jessejay.ch/index.html und djjessejay.ch/index.html, also keine Dublette."
+    },
+    {
+      "path": "archive/legacy-site/snapshots/homepage-variant-2000s.html",
+      "sha256": "12e3d8cb047cd241d3139e99d0bad64464b00e030c76c2f0d80ed4787ff12209",
+      "bytes": 2940,
+      "origin": "MarcelRaschke/jessejay : jessejay.css (umbenannt)",
+      "role": "homepage-snapshot",
+      "note": "Lag unter dem Dateinamen jessejay.css, enthielt aber eine HTML-Startseite (\"since over 25 years the progressive music attack\"). Keine Seite referenziert die Wurzel-Datei; das echte Stylesheet ist _css/jessejay.css. Quelle selbst ist beschädigt (abgeschnittenes <meta favico-Attribut) — unverändert übernommen."
+    }
+  ],
+  "referencedInPlace": [
+    {
+      "path": "_css/jessejay.css",
+      "sha256": "df9d65955d1e29cb24e0c0825daf17b282d7913c0af0edcbc797d1256969306f",
+      "bytes": 1532,
+      "role": "stylesheet (echt)"
+    },
+    {
+      "path": "_js/scripts.js",
+      "sha256": "aa7eef03df404bbd1772e198da20a222b892f35547b492844faa88b004d37ef7",
+      "bytes": 866,
+      "role": "javascript (echt)"
+    },
+    {
+      "path": "news.sql",
+      "sha256": "186356424554187b08f4eff309ecf7cea2e6f92157a008dc8ea544e77f14827c",
+      "bytes": 3088,
+      "role": "sql-dump"
+    },
+    {
+      "path": "imageTable.sql",
+      "sha256": "ba2fd2ae1155cc5994b4f8a30a884970afd564e7a35b5ec418aad72f377307de",
+      "bytes": 3128,
+      "role": "sql-dump"
+    },
+    {
+      "path": "links.sql",
+      "sha256": "852373b7f953e339cdbf220cf2d41a36ba86a32e5066a84f1a2111eac7062984",
+      "bytes": 2194,
+      "role": "sql-dump"
+    },
+    {
+      "path": "soundTable.sql",
+      "sha256": "6f02bd227a91c636cadbec691631e95c8fc6789915fdf2450e65106e0285b18f",
+      "bytes": 3982,
+      "role": "sql-dump"
+    },
+    {
+      "path": "biography.xml",
+      "sha256": "10b25487d09ad2399c45857958b9358dead9adeb822936424e0026e9e5a3de74",
+      "bytes": 5747,
+      "role": "phpmyadmin-xml-dump"
+    },
+    {
+      "path": "home.htm",
+      "sha256": "d863405473c40e14f529eeb487be00de0c64769dbed96b14ff94c066d70c41e6",
+      "bytes": 2924,
+      "role": "homepage (alt)"
+    },
+    {
+      "path": "home.html",
+      "sha256": "1578cbb28c50f67d4936662876d07677797ce4b272db58494bf915244ae12111",
+      "bytes": 1598,
+      "role": "homepage (alt, HTML 4.01)"
+    },
+    {
+      "path": "DJPult.gif",
+      "sha256": "b440d2f2d569de1adca788a5836ec876b99cd95cdfaf5b9c8082f66ee4365825",
+      "bytes": 5631576,
+      "role": "media"
+    },
+    {
+      "path": "JesseJayBanner.mov",
+      "sha256": "93c36a1da750fe1d075bda5db8fed89c651f19804b9223f15c1f79ab836e1648",
+      "bytes": 1528984,
+      "role": "media"
+    },
+    {
+      "path": "RadioStudio.mov",
+      "sha256": "138fb99d25228dc68f7f3a4edcdb603fd3bc379d77632dc1acb5e993ea4bdcc4",
+      "bytes": 21877926,
+      "role": "media"
+    },
+    {
+      "path": "michi.swf",
+      "sha256": "a04e36bfc5c5244d91720e9383c4dff2eb8ab409dca7c7d1ef350ac352222443",
+      "bytes": 21089,
+      "role": "media"
+    }
+  ],
+  "excluded": [
+    {
+      "source": "MarcelRaschke/jessejay.org",
+      "paths": [
+        "biography.php",
+        "contact.php",
+        "events.php",
+        "gallery.php",
+        "gbook.htm",
+        "gbook01.htm",
+        "gbook03.htm",
+        "gbook04.htm",
+        "gbook05.htm",
+        "gbook06.htm",
+        "gbook07.htm",
+        "gbook08.htm",
+        "gbook09.htm",
+        "gbook10.htm",
+        "get_flashplayer_88_31.svg",
+        "home.htm",
+        "home.html",
+        "img_contact_sound.svg",
+        "img_trennquestbook.svg",
+        "jessejay.css",
+        "links.php",
+        "michi.swf",
+        "missingplugins00.htm",
+        "missingplugins01.htm",
+        "missingplugins10.htm",
+        "news.php",
+        "not_found.html",
+        "otsosamba.jpg",
+        "plugins.js",
+        "pluginsjs.js",
+        "spacer.svg"
+      ],
+      "reason": "Inhalte wurden von Wayback-Snapshots (141 517 B) bzw. der SWF-Größe (21 089 B) überschrieben; unter dem jeweiligen Dateinamen liegt nicht mehr der ursprüngliche Inhalt."
+    },
+    {
+      "source": "MarcelRaschke/jessejay.org",
+      "paths": [
+        "CNAME"
+      ],
+      "reason": "Enthält 'jessejay.ch', aber Pages ist in jessejay.org nicht aktiv (/pages -> 404). Toter Rest; beim Archivieren nicht als Domain-Zuordnung missverstehen."
+    },
+    {
+      "source": "MarcelRaschke/djjessejay-",
+      "paths": [
+        "contact.php",
+        "news.php",
+        "events.php",
+        "gallery.php",
+        "gbook01.htm"
+      ],
+      "reason": "Abgeschnitten: contact.php und news.php 0 B, die übrigen 6 B mit dem Inhalt '@codex' — Artefakt eines abgebrochenen Schreibvorgangs, kein Inhalt."
+    },
+    {
+      "source": "MarcelRaschke/djjessejay-",
+      "paths": [
+        "anthropic-mythos.html",
+        "mythos.html",
+        "recurring-anthropic-mythos.html",
+        "workers/anthropic-mythos-assistant.js",
+        "workers/recurring-anthropic-mythos-assistant.js",
+        "scripts/smoke_m10_46.py",
+        "scripts/smoke_m10_72.py",
+        ".vs/",
+        "🔐"
+      ],
+      "reason": "Fremdinhalt eines anderen Themas (Anthropic-Mythos) sowie Editor-/Agenten-Artefakte; gehört nicht zum Legacy-Bestand und darf nicht mitarchiviert werden."
+    },
+    {
+      "source": "alle drei",
+      "paths": [
+        "gbook.htm",
+        "gbook01.htm",
+        "gbook03.htm",
+        "gbook04.htm",
+        "gbook05.htm",
+        "gbook06.htm",
+        "gbook07.htm",
+        "gbook08.htm",
+        "gbook09.htm",
+        "gbook10.htm"
+      ],
+      "reason": "Wayback-Machine-Snapshots (<title>Wayback Machine</title>, 141 517 B), keine Quelle. Als externe Evidenz verlinken statt als Datei einlagern; die Dateien bleiben vorerst an ihrem Ort, damit nichts verloren geht."
+    }
+  ]
+}
