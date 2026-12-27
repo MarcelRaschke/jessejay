@@ -1,0 +1,106 @@
+{
+  "schema": "djjj.legacy-migration/1",
+  "observedAt": "2026-12-27",
+  "repositories": {
+    "archive": {
+      "name": "MarcelRaschke/jessejay",
+      "commit": "fa20b933b77b059324d01a9fb140b9dba40b8385",
+      "pages": false,
+      "role": "historical archive"
+    },
+    "obsoleteCopy": {
+      "name": "MarcelRaschke/jessejay.org",
+      "commit": "5f80f1dc9c657b5a0950c4ae4e03cbabc5ddaafe",
+      "pages": false,
+      "role": "preserved variant; domain dependency unresolved"
+    },
+    "mythos": {
+      "name": "MarcelRaschke/djjessejay-",
+      "commit": "af613dbd5a61526f5b9e10a1e488eb0cf37108c6",
+      "pages": true,
+      "role": "active legacy Pages; retain until verified cutover"
+    }
+  },
+  "adopted": [
+    {
+      "path": "archive/legacy-site/db/djjessejay.sql",
+      "gitBlob": "3402c64163d29c493c86ab5c4aea0222fa6201d3",
+      "bytes": 251898,
+      "sourceRepository": "MarcelRaschke/djjessejay-",
+      "sourceCommit": "af613dbd5a61526f5b9e10a1e488eb0cf37108c6",
+      "sourcePath": "djjessejay.sql",
+      "sourceBlobIdentical": true
+    },
+    {
+      "path": "archive/legacy-site/snapshots/homepage-djjessejay-variant.html",
+      "gitBlob": "bc85f3ca052f16f16dd6c6143f4bd819f0df07f8",
+      "bytes": 18258,
+      "sourceRepository": "MarcelRaschke/djjessejay-",
+      "sourceCommit": "af613dbd5a61526f5b9e10a1e488eb0cf37108c6",
+      "sourcePath": "home.html",
+      "sourceBlobIdentical": true
+    },
+    {
+      "path": "archive/legacy-site/snapshots/homepage-variant-2000s.html",
+      "gitBlob": "9249c85bb82abfa5ecaecc3be9bcbad494fe4c3c",
+      "bytes": 2940,
+      "sourceRepository": "MarcelRaschke/jessejay",
+      "sourceCommit": "c17b849ea995da81a9815d25bfd1cd273fc90249",
+      "sourcePath": "jessejay.css",
+      "sourceBlobIdentical": true
+    }
+  ],
+  "mythosPages": [
+    {
+      "path": "anthropic-mythos.html",
+      "gitBlob": "0653f441a7e9fec35c20ca2514b8fff296a44c69",
+      "bytes": 12758,
+      "publicStatus": 200
+    },
+    {
+      "path": "recurring-anthropic-mythos.html",
+      "gitBlob": "cb1c31547db38dc3e3af787d1d907018241534af",
+      "bytes": 12838,
+      "publicStatus": 200
+    },
+    {
+      "path": "import-your-data.html",
+      "gitBlob": "1f139fede78c8a8c883eb24e92c7153c0c9880fa",
+      "bytes": 11798,
+      "publicStatus": 200
+    },
+    {
+      "path": "mythos.html",
+      "gitBlob": "2009703964c6d3c7631bf252931a40fe905a4d78",
+      "bytes": 11990,
+      "publicStatus": 200
+    }
+  ],
+  "workerReferences": [
+    {
+      "path": "workers/anthropic-mythos-assistant.js",
+      "gitBlob": "da1292bb2eff5b0f0aff560e938b519e9e07c650",
+      "bytes": 2830,
+      "disposition": "source only; runtime and bindings unverified, explicitly excluded from static candidate"
+    },
+    {
+      "path": "workers/recurring-anthropic-mythos-assistant.js",
+      "gitBlob": "ade45dd82a50dcbb75ea047a66e283192222afc4",
+      "bytes": 2876,
+      "disposition": "source only; runtime and bindings unverified, explicitly excluded from static candidate"
+    }
+  ],
+  "linkReplacements": {
+    "contact.php": "https://djjessejay.ch/BDSN/booking.html",
+    "music.php": "https://djjessejay.ch/BDSN/music.html"
+  },
+  "generatedPages": [
+    "index.html",
+    "home.html"
+  ],
+  "constraints": [
+    "metadata-only verification of adopted originals; no database contents read",
+    "staging output is not a deployment",
+    "no archival, deletion, DNS, redirect or release change"
+  ]
+}
