@@ -1,0 +1,50 @@
+{
+  "status": "PASS_LOCAL_ONLY",
+  "sourceCommit": "af613dbd5a61526f5b9e10a1e488eb0cf37108c6",
+  "archiveCommit": "fa20b933b77b059324d01a9fb140b9dba40b8385",
+  "verifiedAdopted": 3,
+  "sourceWorkersExcluded": 2,
+  "publicDeploymentVerified": false,
+  "files": [
+    {
+      "path": "anthropic-mythos.html",
+      "sourceBlob": "0653f441a7e9fec35c20ca2514b8fff296a44c69",
+      "sourceSha256": "8478d1c21664cd5c406e157239ea4f17d6961b52b3454e3fbe6473d7cbd3d3d5",
+      "stagedSha256": "8478d1c21664cd5c406e157239ea4f17d6961b52b3454e3fbe6473d7cbd3d3d5",
+      "bytes": 12758
+    },
+    {
+      "path": "recurring-anthropic-mythos.html",
+      "sourceBlob": "cb1c31547db38dc3e3af787d1d907018241534af",
+      "sourceSha256": "c2115942102bfe222a081e86809fbfc544423ffc81b98e4c4916e3880b644143",
+      "stagedSha256": "c2115942102bfe222a081e86809fbfc544423ffc81b98e4c4916e3880b644143",
+      "bytes": 12838
+    },
+    {
+      "path": "import-your-data.html",
+      "sourceBlob": "1f139fede78c8a8c883eb24e92c7153c0c9880fa",
+      "sourceSha256": "21be82ee35964504d4ac525021a21c418afd3bff778cf2831ed45a744f5b09cd",
+      "stagedSha256": "21be82ee35964504d4ac525021a21c418afd3bff778cf2831ed45a744f5b09cd",
+      "bytes": 11798
+    },
+    {
+      "path": "mythos.html",
+      "sourceBlob": "2009703964c6d3c7631bf252931a40fe905a4d78",
+      "sourceSha256": "c3ae39e1f80221490725ff23d545d6c98ae5f40ec72d7662c7b4e8f9210f5e6d",
+      "stagedSha256": "1007ad2acf877b9242552c9b53eed6d6e74c63ab5c1d614bc57f0a8fb9ab0069",
+      "bytes": 12046
+    },
+    {
+      "path": "index.html",
+      "sourceBlob": null,
+      "stagedSha256": "90486ba6c6fc6a655290a65483c2fc8248deaf7a254ce7c6b3230ae64b748eea",
+      "bytes": 748
+    },
+    {
+      "path": "home.html",
+      "sourceBlob": null,
+      "stagedSha256": "90486ba6c6fc6a655290a65483c2fc8248deaf7a254ce7c6b3230ae64b748eea",
+      "bytes": 748
+    }
+  ]
+}
