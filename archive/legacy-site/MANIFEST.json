@@ -10,7 +10,7 @@
       "bytes": 251898,
       "origin": "MarcelRaschke/djjessejay- : djjessejay.sql",
       "role": "database-dump",
-      "note": "Einziger vollständiger DB-Stand im Trio; existiert genau einmal."
+      "note": "Nicht vollständig: Tabelle guestbook ohne Datensätze, letzte Zeile bricht im Befehl ab (SET COLLATION_CONNECTION=t). Die Inhaltstabellen sind lesbar. Fassung mit vollständigem Dateiende: MarcelRaschke/djjessejay- : auftrittsarchiv-2000-2015.sql."
     },
     {
       "path": "archive/legacy-site/snapshots/homepage-djjessejay-variant.html",
@@ -106,7 +106,8 @@
       "path": "michi.swf",
       "sha256": "a04e36bfc5c5244d91720e9383c4dff2eb8ab409dca7c7d1ef350ac352222443",
       "bytes": 21089,
-      "role": "media"
+      "role": "html unter .swf-Dateinamen",
+      "note": "Kein Flash, sondern ein HTML-Dokument, in allen Versionen der drei Repos. Das Original fehlt."
     }
   ],
   "excluded": [
@@ -179,6 +180,20 @@
         "🔐"
       ],
       "reason": "Fremdinhalt eines anderen Themas (Anthropic-Mythos) sowie Editor-/Agenten-Artefakte; gehört nicht zum Legacy-Bestand und darf nicht mitarchiviert werden."
+    },
+    {
+      "source": "alle drei",
+      "paths": [
+        "guestbook.sql"
+      ],
+      "reason": "Personenbezogene Daten Dritter (revDSG); in allen drei Repos aus main entfernt und bewusst nicht archiviert."
+    },
+    {
+      "source": "MarcelRaschke/djjessejay-",
+      "paths": [
+        "evenTable.xml"
+      ],
+      "reason": "Teilexport mit 25 Events; alle 25 eventIDs stehen auch in archive/legacy-site/db/djjessejay.sql."
     },
     {
       "source": "alle drei",

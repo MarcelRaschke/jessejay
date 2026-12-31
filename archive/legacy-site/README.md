@@ -16,7 +16,7 @@ lesbar ist.
 
 | Pfad | Herkunft | Größe | Rolle |
 | --- | --- | --- | --- |
-| `db/djjessejay.sql` | `djjessejay-`: `djjessejay.sql` | 251 898 B | vollständiger phpMyAdmin-Dump, einziger DB-Stand im Trio |
+| `db/djjessejay.sql` | `djjessejay-`: `djjessejay.sql` | 251 898 B | Datenbank-Dump, nicht vollständig: `guestbook` ohne Datensätze, letzte Zeile abgebrochen; Inhaltstabellen lesbar. Fassung mit vollständigem Dateiende: `auftrittsarchiv-2000-2015.sql` in `djjessejay-` |
 | `snapshots/homepage-djjessejay-variant.html` | `djjessejay-`: `home.html` | 18 258 B | eigenständige de-CH-Startseite, keine Dublette (Wort-Jaccard 0.07 gegen beide modernen Startseiten) |
 | `snapshots/homepage-variant-2000s.html` | `jessejay`: `jessejay.css` (umbenannt) | 2 940 B | HTML-Startseite, die unter einem CSS-Dateinamen lag; Quelle selbst beschädigt (`<meta favico`), unverändert übernommen |
 
@@ -29,7 +29,10 @@ HTML-Seite, und keine Seite des Repos referenzierte sie — die Seiten binden `_
 Diese Dateien liegen bereits intakt im Repo; das Manifest führt sie mit Prüfsumme auf, statt sie ein
 zweites Mal abzulegen: `_css/jessejay.css` (echtes Stylesheet, 1 532 B), `_js/scripts.js` (866 B),
 `news.sql`, `imageTable.sql`, `links.sql`, `soundTable.sql`, `biography.xml`, `home.htm`, `home.html` sowie
-die Mediendateien `DJPult.gif`, `JesseJayBanner.mov`, `RadioStudio.mov`, `michi.swf`.
+die Mediendateien `DJPult.gif`, `JesseJayBanner.mov`, `RadioStudio.mov`.
+
+`michi.swf` liegt ebenfalls hier, ist aber kein Flash, sondern ein HTML-Dokument unter falschem Dateinamen, und
+zwar in allen Versionen der drei Repos. Das Original fehlt.
 
 `jessejay` ist damit der Ort der Original-Substanz: es ist das einzige der drei Repos mit echtem
 Stylesheet, echtem JavaScript, einer unverfälschten `home.html` (HTML 4.01, CRLF) und den Medien.
@@ -50,6 +53,10 @@ Stylesheet, echtem JavaScript, einer unverfälschten `home.html` (HTML 4.01, CRL
 - **`gbook*.htm`** — in allen drei Repos Wayback-Machine-Snapshots (`<title>Wayback Machine</title>`,
   141 517 B), keine Quelle. Sie bleiben vorerst an ihrem Ort; als Evidenz gehören sie verlinkt, nicht
   eingelagert.
+
+- **`guestbook.sql`** — enthielt personenbezogene Daten Dritter (revDSG), in allen drei Repos aus `main` entfernt
+  und bewusst nicht archiviert.
+- **`evenTable.xml`** — Teilexport mit 25 Events, die alle auch in `db/djjessejay.sql` stehen.
 
 ## Was das für die drei Repos bedeutet
 
