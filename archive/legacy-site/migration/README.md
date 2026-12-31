@@ -5,6 +5,9 @@ Stand 2026-12-27. Diese Ergänzung zu ../MANIFEST.json verschiebt oder löscht k
 und Dateigrößen. Alle drei bereits übernommenen Originale sind als identische Git-Blobs
 nachgewiesen; die SQL- und Medieninhalte werden dabei nicht geöffnet.
 
+Nachtrag 2026-12-31: `db/djjessejay.sql` ist auf `main` durch `db/auftrittsarchiv-2000-2015.sql` ersetzt.
+`DEPENDENCIES.json` beschreibt weiterhin den gepinnten Stand vom 27.12. und bleibt deshalb unverändert.
+
 ## Repo-Rollen
 
 - `jessejay`: Historisches Archiv, keine GitHub Pages. Hier bleibt der Originalbestand.

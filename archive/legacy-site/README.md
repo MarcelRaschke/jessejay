@@ -16,13 +16,22 @@ lesbar ist.
 
 | Pfad | Herkunft | Größe | Rolle |
 | --- | --- | --- | --- |
-| `db/djjessejay.sql` | `djjessejay-`: `djjessejay.sql` | 251 898 B | Datenbank-Dump, nicht vollständig: `guestbook` ohne Datensätze, letzte Zeile abgebrochen; Inhaltstabellen lesbar. Fassung mit vollständigem Dateiende: `auftrittsarchiv-2000-2015.sql` in `djjessejay-` |
+| `db/auftrittsarchiv-2000-2015.sql` | `djjessejay-`: `auftrittsarchiv-2000-2015.sql` | 251 924 B | Datenbank-Dump mit vollständigem Dateiende; `guestbook` ohne Datensätze, Newsletter-Adresse geleert. Ersetzt `db/djjessejay.sql` |
 | `snapshots/homepage-djjessejay-variant.html` | `djjessejay-`: `home.html` | 18 258 B | eigenständige de-CH-Startseite, keine Dublette (Wort-Jaccard 0.07 gegen beide modernen Startseiten) |
 | `snapshots/homepage-variant-2000s.html` | `jessejay`: `jessejay.css` (umbenannt) | 2 940 B | HTML-Startseite, die unter einem CSS-Dateinamen lag; Quelle selbst beschädigt (`<meta favico`), unverändert übernommen |
 
 `jessejay.css` im Wurzelverzeichnis gibt es deshalb nicht mehr. Sie war **kein** Stylesheet, sondern diese
 HTML-Seite, und keine Seite des Repos referenzierte sie — die Seiten binden `_css/jessejay.css` ein
 (3 Treffer in `missingplugins_*.html`, `contact.php`).
+
+### Dump importieren
+
+Der Dump liegt byte-identisch zur Quelle hier. Nach `LOCK TABLES guestbook` fehlt ein `UNLOCK TABLES`, deshalb
+bricht ein direkter Import mit Fehler 1100 ab. So läuft er durch (getestet mit MariaDB, 8 Tabellen, 1371 Events):
+
+```sh
+sed '/^LOCK TABLES `guestbook` WRITE;$/a UNLOCK TABLES;' db/auftrittsarchiv-2000-2015.sql | mariadb ZIELDATENBANK
+```
 
 ## Bleibt an seinem Ort (nicht dupliziert)
 
@@ -56,13 +65,13 @@ Stylesheet, echtem JavaScript, einer unverfälschten `home.html` (HTML 4.01, CRL
 
 - **`guestbook.sql`** — enthielt personenbezogene Daten Dritter (revDSG), in allen drei Repos aus `main` entfernt
   und bewusst nicht archiviert.
-- **`evenTable.xml`** — Teilexport mit 25 Events, die alle auch in `db/djjessejay.sql` stehen.
+- **`evenTable.xml`** — Teilexport mit 25 Events, die alle auch in `db/auftrittsarchiv-2000-2015.sql` stehen.
 
 ## Was das für die drei Repos bedeutet
 
 1. `jessejay` bleibt — hier liegt die Original-Substanz und ab jetzt auch der gerettete Datenbankstand.
 2. `jessejay.org` kann ohne Inhaltsverlust archiviert werden.
-3. `djjessejay-` erst archivieren, nachdem `djjessejay.sql` hier angekommen ist (dieser PR) und die
+3. `djjessejay-` erst archivieren, nachdem die Datenbank hier angekommen ist (erledigt) und die
    Fremdinhalte anderswo gesichert sind.
 
 Die Archivierung eines Repos ist eine Einstellung auf GitHub und wird dort ausgeführt, nicht aus diesem
