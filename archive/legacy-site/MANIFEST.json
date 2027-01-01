@@ -5,12 +5,12 @@
   "method": "git ls-files + SHA-256 je Datei über die Klone von jessejay, jessejay.org und djjessejay-; ergänzend 'file'-Typ und Byte-Größe.",
   "taken": [
     {
-      "path": "archive/legacy-site/db/djjessejay.sql",
-      "sha256": "8769fc91142cad204114637b4014751821fde911a81cf69bb2b15f9946f5bc07",
-      "bytes": 251898,
-      "origin": "MarcelRaschke/djjessejay- : djjessejay.sql",
+      "path": "archive/legacy-site/db/auftrittsarchiv-2000-2015.sql",
+      "sha256": "17aad7e24cdbb606b79b90707d458f8c7b223d3732cbd9df6d3e447b72841291",
+      "bytes": 251924,
+      "origin": "MarcelRaschke/djjessejay- : auftrittsarchiv-2000-2015.sql (Commit 285b323)",
       "role": "database-dump",
-      "note": "Nicht vollständig: Tabelle guestbook ohne Datensätze, letzte Zeile bricht im Befehl ab (SET COLLATION_CONNECTION=t). Die Inhaltstabellen sind lesbar. Fassung mit vollständigem Dateiende: MarcelRaschke/djjessejay- : auftrittsarchiv-2000-2015.sql."
+      "note": "Vollständiges Dateiende. Tabelle guestbook ohne Datensätze, Newsletter-Adresse geleert (2 Stellen). Ersetzt die frühere Fassung db/djjessejay.sql, deren letzte Zeilen fehlten. Import bricht mit Fehler 1100 ab, weil nach LOCK TABLES guestbook ein UNLOCK TABLES fehlt; Import-Befehl in README.md."
     },
     {
       "path": "archive/legacy-site/snapshots/homepage-djjessejay-variant.html",
@@ -193,7 +193,7 @@
       "paths": [
         "evenTable.xml"
       ],
-      "reason": "Teilexport mit 25 Events; alle 25 eventIDs stehen auch in archive/legacy-site/db/djjessejay.sql."
+      "reason": "Teilexport mit 25 Events; alle 25 eventIDs stehen auch in archive/legacy-site/db/auftrittsarchiv-2000-2015.sql."
     },
     {
       "source": "alle drei",
